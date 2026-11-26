@@ -1,3 +1,5 @@
+**English** · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Čeština](README.cs.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Bahasa Indonesia](README.id.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Polski](README.pl.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [ئۇيغۇرچە](README.ug.md) · [Tiếng Việt](README.vi.md)
+
 # Behavior checks
 
 Scenarios for the tutor. The ones that can be checked mechanically live in [`cases.json`](cases.json) and run with `node scripts/run-evals.mjs [case-id]` (needs the `claude` CLI; each case replays a real multi-turn session, so it costs tokens; `EVAL_DEBUG=1` prints every turn; there is also a manual GitHub workflow, *Behavior evals*, which needs an `ANTHROPIC_API_KEY` secret). The table below is the full list, including cases that need a human to judge.
